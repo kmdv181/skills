@@ -2,6 +2,10 @@
 
 What this marketplace has shipped, newest first. Versions refer to the plugin manifests; dates come from git history, and the commit messages carry the full reasoning and evidence behind every line here.
 
+## 2026-12-17
+
+- `translate-rs` 0.45.0 — add the Serbian-focused translation skill, eight trilingual glossaries, explicit target/style/script prefixes, and current-invocation file scoping. Adapt the tested private ChatGPT release for CLI use without adding a second marketplace or external translation service.
+
 ## 2026-10-29
 
 - The marketplace is renamed from `kmdv181` to `kmdv181-skills`. Plugin ids are now `<plugin>@kmdv181-skills`. On every machine, remove the old marketplace, add `kmdv181/skills` again and reinstall. `lang` 0.1.1 and `ghostty-config` 0.1.13 only update the install commands in their docs.
