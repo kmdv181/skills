@@ -1,0 +1,4 @@
+interface:
+  display_name: Translate-RS
+  short_description: Serbian ↔ Russian / English
+  default_prompt: Kako se osećaš?

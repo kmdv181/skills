@@ -39,6 +39,16 @@
         "name": "Kirill Medvedev",
         "email": "i@kmdv.dev"
       }
+    },
+    {
+      "name": "translate-rs",
+      "source": "./plugins/translate-rs",
+      "description": "Translate messages and supported documents to and from Serbian, with Russian and English routing, contextual glossaries and optional language, style and script prefixes.",
+      "category": "productivity",
+      "version": "0.45.0",
+      "author": {
+        "name": "Kirill Medvedev"
+      }
     }
   ]
 }

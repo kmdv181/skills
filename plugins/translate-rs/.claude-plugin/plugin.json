@@ -1,0 +1,19 @@
+{
+  "name": "translate-rs",
+  "version": "0.45.0",
+  "description": "Translate messages and supported documents to and from Serbian, with Russian and English routing, contextual glossaries and optional language, style and script prefixes.",
+  "author": {
+    "name": "Kirill Medvedev"
+  },
+  "keywords": [
+    "translation",
+    "Serbian",
+    "Russian",
+    "English",
+    "Serbian Latin",
+    "Serbian Cyrillic",
+    "documents",
+    "multilingual"
+  ],
+  "license": "MIT"
+}
